@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Mochi Vidhi</h1>
 <h3 align="center">Frontend Developer from India 🇮🇳</h3>
 
+<img align="right" alt="Coding animation" width="400" src="https://media.tenor.com/QVC1Nmb9TwUAAAAi/coding.gif" />
+
 ---
 
 ### 🚀 About Me
@@ -36,6 +38,8 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
+![Magic UI](https://img.shields.io/badge/Magic_UI-7C3AED?style=for-the-badge)
 
 **Languages & Tools**
 
@@ -51,21 +55,6 @@
 - 🔹 Mobile apps with React Native
 - 🔹 Theming (light and dark mode), UI/UX and performance
 - 🔹 Solving DSA problems daily
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mochi-vidhi&show_icons=true&theme=react&hide_border=true" />
-    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mochi-vidhi&show_icons=true&theme=default&hide_border=true" width="48%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mochi-vidhi&theme=react&hide_border=true" />
-    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=mochi-vidhi&theme=default&hide_border=true" width="48%" />
-  </picture>
-</p>
 
 ---
 
