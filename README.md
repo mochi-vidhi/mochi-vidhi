@@ -8,7 +8,6 @@
 ### 🚀 About Me
 
 - 💼 **Frontend Developer** at **EmployeesClock**
-- 🧑‍💻 **Part-time Developer** at **Etech Pvt. Ltd.**
 - 🎓 B.Tech student in **Information Technology**
 - 🎨 I build clean, responsive and accessible UIs with light and dark themes
 - 🌱 Currently learning **modern React, React Native and TypeScript**
