@@ -1,6 +1,6 @@
   
 <h1 align="center">Hi 👋, I'm Mochi Vidhi</h1>
-<h3 align="center">Frontend Developer | B.Tech IT Student from India 🇮🇳</h3>
+<h3 align="center">Frontend Developer | EmployeesClock from India 🇮🇳</h3>
 
 <img align="right" alt="Coding" width="400"
 src="https://media.tenor.com/QVC1Nmb9TwUAAAAi/coding.gif" />
